@@ -61,8 +61,8 @@ modules:
             "$@"
       - type: file
         dest-filename: RemNote.AppImage
-        url: https://download2.remnote.io/remnote-desktop2/RemNote-1.30.24.AppImage
-        sha256: fdd94cc2991d29f4d9d18105b7a9b2921d229b2a1b5c2cb89366996e4d49a271
+        url: https://download2.remnote.io/remnote-desktop2/RemNote-1.30.29.AppImage
+        sha256: eb6904484f08a16450e5fd0ab00d6623228373cf12e6be63206f29702b3d310b
         x-checker-data:
           type: rotating-url
           url: https://backend.remnote.com/desktop/linux
